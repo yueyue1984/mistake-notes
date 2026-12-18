@@ -1,0 +1,24 @@
+name: mistake_notes_app
+description: 小学生错题本 - 记录错题、标注错因、举一反三练习
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.0          # 本地 SQLite 数据库
+  path: ^1.8.3             # 路径拼接
+  path_provider: ^2.1.1    # 获取手机上的数据库存放目录
+  image_picker: ^1.0.7     # 拍照 / 从相册选图
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
